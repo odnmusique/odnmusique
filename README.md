@@ -18,19 +18,19 @@ A look at what I'm exploring and collecting, based on my [starred repos](https:/
 
 | Topic | Repos |
 |-------|------:|
-| AI Agents & Orchestration | 154 |
-| Web Development & Frontend | 134 |
-| Claude Code Skills & Plugins | 110 |
-| Generative AI & LLMs | 82 |
-| MCP Servers & Integrations | 68 |
-| Terminal, CLI & Hardware | 57 |
-| DevOps, Cloud & Infrastructure | 54 |
-| Audio, Video & Media | 53 |
-| Productivity & Project Management | 47 |
-| Security, Privacy & OSINT | 45 |
-| E-commerce & Business | 41 |
-| Machine Learning & Data Science | 38 |
-| Communication & Email | 31 |
-| Trading, Finance & Crypto | 31 |
-| Education & Learning | 29 |
-| Document Processing & OCR | 21 |
+| [AI Agents & Orchestration](https://github.com/stars/oiseaudenuit/lists/ai-agents-orchestration) | 154 |
+| [Web Development & Frontend](https://github.com/stars/oiseaudenuit/lists/web-development-frontend) | 134 |
+| [Claude Code Skills & Plugins](https://github.com/stars/oiseaudenuit/lists/claude-code-skills-plugins) | 110 |
+| [Generative AI & LLMs](https://github.com/stars/oiseaudenuit/lists/generative-ai-llms) | 82 |
+| [MCP Servers & Integrations](https://github.com/stars/oiseaudenuit/lists/mcp-servers-integrations) | 68 |
+| [Terminal, CLI & Hardware](https://github.com/stars/oiseaudenuit/lists/terminal-cli-hardware) | 57 |
+| [DevOps, Cloud & Infrastructure](https://github.com/stars/oiseaudenuit/lists/devops-cloud-infrastructure) | 54 |
+| [Audio, Video & Media](https://github.com/stars/oiseaudenuit/lists/audio-video-media) | 53 |
+| [Productivity & Project Management](https://github.com/stars/oiseaudenuit/lists/productivity-project-management) | 47 |
+| [Security, Privacy & OSINT](https://github.com/stars/oiseaudenuit/lists/security-privacy-osint) | 45 |
+| [E-commerce & Business](https://github.com/stars/oiseaudenuit/lists/e-commerce-business) | 41 |
+| [Machine Learning & Data Science](https://github.com/stars/oiseaudenuit/lists/machine-learning-data-science) | 38 |
+| [Communication & Email](https://github.com/stars/oiseaudenuit/lists/communication-email) | 31 |
+| [Trading, Finance & Crypto](https://github.com/stars/oiseaudenuit/lists/trading-finance-crypto) | 31 |
+| [Education & Learning](https://github.com/stars/oiseaudenuit/lists/education-learning) | 29 |
+| [Document Processing & OCR](https://github.com/stars/oiseaudenuit/lists/document-processing-ocr) | 21 |
