@@ -18,19 +18,19 @@ A look at what I'm exploring and collecting, based on my [starred repos](https:/
 
 | Topic | Repos |
 |-------|------:|
-| AI Agents & Orchestration | 129 |
-| Web Development & Frontend | 112 |
-| Claude Code Skills & Plugins | 81 |
-| Generative AI & LLMs | 70 |
-| MCP Servers & Integrations | 63 |
-| DevOps, Cloud & Infrastructure | 45 |
-| Audio, Video & Media | 44 |
-| Terminal, CLI & Hardware | 41 |
-| Productivity & Project Management | 37 |
-| E-commerce & Business | 34 |
-| Machine Learning & Data Science | 34 |
-| Security, Privacy & OSINT | 31 |
-| Trading, Finance & Crypto | 28 |
-| Education & Learning | 26 |
-| Communication & Email | 23 |
-| Document Processing & OCR | 18 |
+| AI Agents & Orchestration | 154 |
+| Web Development & Frontend | 134 |
+| Claude Code Skills & Plugins | 110 |
+| Generative AI & LLMs | 82 |
+| MCP Servers & Integrations | 68 |
+| Terminal, CLI & Hardware | 57 |
+| DevOps, Cloud & Infrastructure | 54 |
+| Audio, Video & Media | 53 |
+| Productivity & Project Management | 47 |
+| Security, Privacy & OSINT | 45 |
+| E-commerce & Business | 41 |
+| Machine Learning & Data Science | 38 |
+| Communication & Email | 31 |
+| Trading, Finance & Crypto | 31 |
+| Education & Learning | 29 |
+| Document Processing & OCR | 21 |
